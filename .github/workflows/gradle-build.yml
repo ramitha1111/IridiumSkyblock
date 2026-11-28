@@ -4,7 +4,9 @@
 # This worflow will also upload an artifact to Nexus, Hangar, Modrinth, and GitHub releases.
 
 name: Java CI with Gradle
-on: [ push ]
+on:
+  workflow_dispatch:
+  "push":
 
 jobs:
   build:
